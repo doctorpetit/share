@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>틱톡 광고 현황</title>
+<style>
+  :root { --ink:#1a1a1a; --sub:#666; --line:#e5e5e5; --bg:#fff; --warn:#b42318; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family:-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+         font-size:15px; line-height:1.55; }
+  .wrap { max-width:860px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .date { color:var(--sub); font-size:13px; margin:0 0 18px; }
+  .top { border-top:2px solid var(--ink); border-bottom:1px solid var(--line); padding:12px 0; margin-bottom:8px; }
+  .top p { margin:4px 0; }
+  .top b { display:inline-block; min-width:56px; }
+  .note { color:var(--sub); font-size:13px; margin:10px 0 24px; }
+  h2 { font-size:16px; margin:28px 0 4px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+  .ad { display:flex; gap:18px; padding:16px 0; border-bottom:1px solid var(--line); align-items:flex-start; }
+  .ad img { width:180px; height:auto; border-radius:14px; border:1px solid var(--line); flex:none; }
+  .ad .txt { flex:1; min-width:0; overflow-wrap:anywhere; }
+  .ad h3 { font-size:16px; margin:2px 0 8px; }
+  .ad ul { margin:0; padding-left:18px; }
+  .ad li { margin:3px 0; }
+  .ad .v { font-weight:600; }
+  .ad .v.warn { color:var(--warn); }
+  .sum { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0 0 8px; }
+  .sum table { width:100%; border-collapse:collapse; font-size:14px; min-width:720px; }
+  .sum th, .sum td { text-align:left; padding:8px 10px 8px 0; border-bottom:1px solid var(--line); vertical-align:top; }
+  .sum th { color:var(--sub); font-weight:600; font-size:13px; white-space:nowrap; }
+  .sum td.n, .sum td:first-child { white-space:nowrap; }
+  .sum tr.total td { font-weight:600; border-top:1px solid var(--ink); }
+  .g { display:inline-block; font-size:12px; font-weight:700; line-height:1; padding:5px 9px; border-radius:6px; margin-right:6px; vertical-align:1px; white-space:nowrap; }
+  .g-good { background:#e6f4ea; color:#1e6b34; }
+  .g-mid { background:#fdf1d6; color:#8a5a00; }
+  .g-bad { background:#fde8e8; color:#a12a2a; }
+  .g-wait { background:#eceff2; color:#55606c; }
+  .hint { display:none; color:var(--sub); font-size:12px; margin:4px 0 0; }
+  .foot { color:var(--sub); font-size:13px; margin-top:28px; }
+  .foot p { margin:4px 0; }
+  @media (max-width:560px) {
+    .ad { gap:12px; }
+    .ad img { width:120px; border-radius:10px; }
+    .ad h3 { font-size:15px; }
+    body { font-size:14px; }
+    .hint { display:block; }
+    .sum { overflow:visible; }
+    .sum table { min-width:0; }
+    .sum thead { display:none; }
+    .sum table, .sum tbody { display:block; }
+    .sum tr { display:flex; flex-wrap:wrap; padding:12px 0; border-bottom:1px solid var(--line); }
+    .sum tr.total { border-top:1px solid var(--ink); }
+    .sum th, .sum td { border:0; padding:2px 0; }
+    .sum td { flex:0 0 50%; white-space:normal !important; font-size:13px; }
+    .sum td[data-label]::before { content:attr(data-label); display:block; color:var(--sub); font-size:11px; font-weight:400; }
+    .sum td.p { flex-basis:100%; order:0; font-size:16px; font-weight:700; }
+    .sum td.e { flex-basis:100%; order:1; margin:4px 0 6px; font-size:14px; }
+    .sum td.n { order:2; }
+    .sum td.j { flex-basis:100%; order:3; margin-top:6px; }
+    .sum tr.total td.e { font-weight:600; }
+    .sum tr.total td { border-top:0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>틱톡 광고 현황 (Dr.Petit 미국)</h1>
+<p class="date">12-03 기준 · 틱톡 광고 계정 dr.petit · 금액은 달러 · 틱톡 숫자 12-03 16시 기준 — 12-02(계정 시간)는 한국 18시에 끝남 · 아마존 숫자는 12-02까지(아마존 최신일)</p>
+
+<h2>이 결제는 어디서? (12-03 대표 폰 카드 문자)</h2>
+<div class="sum">
+  <table>
+    <thead>
+      <tr><th>결제 문자</th><th>광고 계정</th><th>무엇에 쓴 돈</th><th>확인한 곳</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="p">KB 8823 'TIKTOK ADS' 7건 · 12:04~13:44 · 합 $160.60</td><td class="j" data-label="광고 계정">틱톡 광고 계정 dr.petit(ID 7693…0776) — 이 판의 광고 11개가 있는 계정</td><td class="j" data-label="무엇에 쓴 돈">틱톡 광고 11개에 쓴 돈. 한 번에 내지 않고 쓴 돈이 정해 둔 금액(문턱)에 닿을 때마다 결제되고, 그때마다 문턱이 올라감($11 → $16.50 → $22 → $27.50 → $33 → $39.60). 다음 문턱 $53.00(지금 $34.12까지 씀)</td><td class="j" data-label="확인한 곳">틱톡 결제 화면 거래 내역 — 7건 시각·금액·카드 8823 모두 같음(계정 시간 12-02 18:04~19:44 = 한국 12-03 12:04~13:44). 문자 앞뒤에도 같은 카드 결제 있음(11:38 · 11:51 각 $5.50, 15:16 $48.40)</td></tr>
+      <tr><td class="p">KB 8840 'FACEBK *7F' · 12:59 · ₩48,175</td><td class="j" data-label="광고 계정">화장품 인스타(메타) 광고 계정 아님 — 화장품 메타 계정 2개 어디에도 이 결제가 없음. 원화 결제라 달러로 결제되는 병원 일본 메타 계정도 아님</td><td class="j" data-label="무엇에 쓴 돈">모름. 카드 8840(MasterCard)은 메타 'dr.petit cosmetics'에 등록돼 '닥터쁘띠글로벌 광고' 계정의 기본 카드지만, 그 계정은 최근 지출·결제 0</td><td class="j" data-label="확인한 곳">메타 결제 화면 — 광고 계정 2개 결제 내역(11-27~12-03) · 결제 수단 · 메타 인증·Meta One 구독(결제 수단 없음). 이 로그인으로 보이는 메타 비즈니스는 dr.petit cosmetics 1개뿐</td></tr>
+    </tbody>
+  </table>
+</div>
+<p style="margin:8px 0 0;"><b>결론:</b> ① 8823 TIKTOK ADS 7건($160.60) = <b>맞음</b> — 화장품 틱톡 광고 계정 dr.petit(이 판의 광고 11개). ② 8840 FACEBK ₩48,175 = <b>화장품 인스타(메타) 아님</b> — 화장품 인스타 광고 계정(1776…3915)은 신한 Visa 6909로 결제(12-03 ₩127,373). 이 ₩48,175는 원화로 결제되는 다른 메타 계정(우리 로그인 밖 — 병원 쪽 원화 계정이나 인스타 앱 '홍보하기' 결제일 수 있음, 추정) → 병원 메타 로그인(크롬 박서현 프로필) 결제 내역이나 카드 명세서 'FACEBK *' 뒤 참조 번호로 확정.</p>
+<p style="color:var(--sub); font-size:13px; margin:6px 0 0;">참고: 같은 카드 8840의 11-27 메타 결제 ₩110,641도 같은 이유로 화장품 계정에서 못 찾음. 틱톡 샵용 광고 계정(Ondoctor Inc.)은 12-03 결제·지출 없음(마지막 결제 10-31).</p>
+
+<h2>한눈에 보기</h2>
+<div class="sum">
+  <table>
+    <thead>
+      <tr><th>제품</th><th>광고 수</th><th>하루 예산 합</th><th>12-02 지출</th><th>클릭률</th><th>아마존 구매·매출</th><th>판정</th><th>평가</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="p">판테놀 크림</td><td class="n" data-label="광고 수">3 (켜짐 3)</td><td class="n" data-label="하루 예산 합">$110</td><td class="n" data-label="12-02 지출">$96.95</td><td class="n" data-label="클릭률">18.4~55.6%</td><td class="n" data-label="아마존 구매·매출">0건 · $0</td><td class="j" data-label="판정">클릭은 싸고 많지만 구매 0 — milkybloom 클릭률 비정상</td><td class="e"><span class="g g-mid">보통</span> milkybloom이 장바구니 110까지 데려옴, 나머지 2개는 판단 전</td></tr>
+      <tr><td class="p">비타민K 크림</td><td class="n" data-label="광고 수">4 (켜짐 3 · 예약 1)</td><td class="n" data-label="하루 예산 합">$160</td><td class="n" data-label="12-02 지출">$100.58</td><td class="n" data-label="클릭률">1.2~3.3%</td><td class="n" data-label="아마존 구매·매출">0건 · $0</td><td class="j" data-label="판정">숫자는 자연스러움, 구매 0 — ashley 클릭당 가장 비쌈</td><td class="e"><span class="g g-bad">나쁨</span> 세 광고 합쳐 장바구니 2, 1개는 시작 전</td></tr>
+      <tr><td class="p">PDRN 립세럼</td><td class="n" data-label="광고 수">2 (켜짐 2)</td><td class="n" data-label="하루 예산 합">$90</td><td class="n" data-label="12-02 지출">$97.16</td><td class="n" data-label="클릭률">4.0~4.9%</td><td class="n" data-label="아마존 구매·매출">0건 · $0</td><td class="j" data-label="판정">클릭률은 보통(약 1%)보다 조금 높음, 구매 0</td><td class="e"><span class="g g-bad">나쁨</span> 상품 페이지 769까지 오지만 장바구니 0</td></tr>
+      <tr><td class="p">히알 볼륨 립글로스</td><td class="n" data-label="광고 수">1 (켜짐 1)</td><td class="n" data-label="하루 예산 합">$20</td><td class="n" data-label="12-02 지출">$19.47</td><td class="n" data-label="클릭률">70.6%</td><td class="n" data-label="아마존 구매·매출">0건 · $0</td><td class="j" data-label="판정">클릭률 비정상 — 장바구니 6, 구매 0</td><td class="e"><span class="g g-mid">보통</span> 상품 페이지 5,212 · 장바구니 6, 구매 아직</td></tr>
+      <tr><td class="p">마일드 클렌징워터</td><td class="n" data-label="광고 수">1 (켜짐 1)</td><td class="n" data-label="하루 예산 합">$30</td><td class="n" data-label="12-02 지출">$29.37</td><td class="n" data-label="클릭률">24.1%</td><td class="n" data-label="아마존 구매·매출">0건 · $0</td><td class="j" data-label="판정">주소·상품은 정상 — 틱톡 클릭 2,451 중 아마존 상품 조회 7, 구매 0</td><td class="e"><span class="g g-bad">나쁨</span> 상품 페이지까지 거의 안 감(7)</td></tr>
+      <tr class="total"><td class="p">합계</td><td class="n" data-label="광고 수">11 (켜짐 10 · 예약 1)</td><td class="n" data-label="하루 예산 합">$410</td><td class="n" data-label="12-02 지출">$343.53</td><td class="n" data-label="클릭률">—</td><td class="n" data-label="아마존 구매·매출">0건 · $0</td><td class="j" data-label="판정">11개 모두 아마존 구매 0</td><td class="e"><span class="g g-bad">나쁨</span> 하루 $343 쓰고 아직 구매 0(구매는 늦게 잡혀 12월 중순 다시 봄)</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="hint">하루 예산 합은 12-03 기준(예약 1개 포함) · 아마존은 11-03~12-02(최신일)</p>
+<p style="color:var(--sub); font-size:13px; margin:8px 0 0;">평가 기준: <span class="g g-good">좋음</span>= 아마존 구매가 나옴 · <span class="g g-mid">보통</span>= 아마존 상품 페이지까지 많이 오고 장바구니도 생김, 구매는 아직 · <span class="g g-bad">나쁨</span>= 돈은 나가는데 상품 페이지·장바구니까지 거의 안 옴(또는 클릭이 비쌈) · <span class="g g-wait">판단 전</span>= 시작 전이거나 아마존 숫자가 아직 없음</p>
+<p style="color:var(--sub); font-size:13px; margin:8px 0 0;">틱톡샵: 샵으로 가는 광고 없음(11개 모두 아마존 주소 · 샵 판매 광고 GMV Max 없음 · 샵용 광고 계정 11-03~12-03 지출 0) · 샵 주문 0건 · $0(판매자 센터, 지난 12개월 전체)</p>
+
+<h2>판테놀 크림 · 3개</h2>
+
+<div class="ad">
+  <img src="img/01_heyjolie.png" alt="판테놀 크림 heyjolie1123 광고 미리보기">
+  <div class="txt">
+    <h3>heyjolie1123</h3>
+    <ul>
+      <li>12-02 만듦 · 하루 예산 $30</li>
+      <li>12-02 지출 $28.65 · 클릭률 18.4% · 클릭당 $0.02</li>
+      <li>아마존: 아직 0(클릭부터 0) — 틱톡 클릭 1,673 · 태그 짝은 맞음(TT_PanthenolCream_INF03) · 아마존 최신일이 아직 12-02(12-03 18시 확인) → 12-04 숫자로 다시</li>
+      <li class="v">클릭률이 보통(약 1%)보다 너무 높음 · 아마존 구매 아직 0 — 12-04 숫자로 다시 봄</li>
+      <li class="v">평가 <span class="g g-wait">판단 전</span> 12-02 시작이라 아마존 숫자가 아직 안 들어옴(12-04에 평가)</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ad">
+  <img src="img/03_jebbi.png" alt="판테놀 크림 jebbi 광고 미리보기">
+  <div class="txt">
+    <h3>jebbi</h3>
+    <ul>
+      <li>12-02 만듦 · 하루 예산 $30</li>
+      <li>12-02 지출 $29.77 · 클릭률 20.0% · 클릭당 $0.02</li>
+      <li>아마존: 아직 0(클릭부터 0) — 틱톡 클릭 1,955 · 태그 짝은 맞음(TT_PanthenolCream_INF01) · 아마존 최신일이 아직 12-02(12-03 18시 확인) → 12-04 숫자로 다시</li>
+      <li class="v">위와 같음 — 클릭은 싸게 많이 나옴, 아마존 구매 아직 0 — 12-04 숫자로 다시 봄</li>
+      <li class="v">평가 <span class="g g-wait">판단 전</span> 12-02 시작이라 아마존 숫자가 아직 안 들어옴(12-04에 평가)</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ad">
+  <img src="img/11_panthenol_milkybloom.png" alt="판테놀 크림 milkybloom1225 광고 미리보기">
+  <div class="txt">
+    <h3>milkybloom1225</h3>
+    <ul>
+      <li>하루 예산 $50</li>
+      <li>12-02 지출 $38.53 · 클릭률 55.6% · 클릭당 $0.01</li>
+      <li>아마존: 조회 17,314 · 장바구니 110 · 구매 0건 · 매출 $0</li>
+      <li class="v warn">클릭률은 비정상(55.6%)이지만 클릭 대부분은 실제 방문 — 틱톡 클릭 21,728 중 80%(17,314)가 아마존 상품 페이지까지 옴 · 장바구니 110인데 구매 0</li>
+      <li class="v">평가 <span class="g g-mid">보통</span> 11개 중 아마존으로 가장 많이 데려옴(상품 페이지 17,314 · 장바구니 110), 구매는 아직 0</li>
+    </ul>
+  </div>
+</div>
+
+<h2>비타민K 크림 · 4개</h2>
+
+<div class="ad">
+  <img src="img/02_blurrytokki.png" alt="비타민K 크림 blurrytokki 광고 미리보기">
+  <div class="txt">
+    <h3>blurrytokki</h3>
+    <ul>
+      <li>예약 — 12-03 시작 · 하루 예산 $30</li>
+      <li>아직 지출 없음</li>
+      <li>아마존: 시작 전</li>
+      <li class="v">시작 전</li>
+      <li class="v">평가 <span class="g g-wait">판단 전</span> 12-03 시작 예약이라 아직 숫자 없음</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ad">
+  <img src="img/08_jb_vitamink.png" alt="비타민K 크림 Jerry and Beanstalk 광고 미리보기">
+  <div class="txt">
+    <h3>Jerry and Beanstalk (자동 광고 Smart+)</h3>
+    <ul>
+      <li>하루 예산 $70 · 크리에이터 영상 여러 개를 틱톡이 골라 돌림</li>
+      <li>12-02 지출 $47.56 · 클릭률 2.0% · 클릭당 $0.18</li>
+      <li>아마존: 조회 3,280 · 장바구니 2 · 구매 0건 · 매출 $0 (ashley·gianna와 같은 태그 — 세 광고 합친 숫자)</li>
+      <li class="v">클릭률 2.0% — 숫자가 자연스러운 편</li>
+      <li class="v">평가 <span class="g g-bad">나쁨</span> 세 광고 합쳐 상품 페이지 3,280인데 장바구니 2 · 구매 0</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ad">
+  <img src="img/09_ashleygracechen.png" alt="비타민K 크림 ashleygracechen 광고 미리보기">
+  <div class="txt">
+    <h3>ashleygracechen</h3>
+    <ul>
+      <li>11-26 만듦 · 하루 예산 $30</li>
+      <li>12-02 지출 $26.06 · 클릭률 1.2% · 클릭당 $0.93</li>
+      <li>아마존: Jerry and Beanstalk 비타민K와 같은 태그를 써서 광고별로 못 나눔 — 세 광고 합 조회 3,280 · 장바구니 2 · 구매 0건 · 매출 $0</li>
+      <li class="v warn">클릭당 가장 비쌈 — 줄이기 1순위(12-01 점검과 같음)</li>
+      <li class="v">평가 <span class="g g-bad">나쁨</span> 클릭당 $0.93로 가장 비싸고, 세 광고 합쳐 장바구니 2 · 구매 0</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ad">
+  <img src="img/10_giannarose.png" alt="비타민K 크림 giannarose 광고 미리보기">
+  <div class="txt">
+    <h3>giannarose</h3>
+    <ul>
+      <li>11-26 만듦 · 하루 예산 $30</li>
+      <li>12-02 지출 $26.96 · 클릭률 3.3% · 클릭당 $0.31</li>
+      <li>아마존: Jerry and Beanstalk 비타민K와 같은 태그를 써서 광고별로 못 나눔 — 세 광고 합 조회 3,280 · 장바구니 2 · 구매 0건 · 매출 $0</li>
+      <li class="v">클릭률은 보통(약 1%)보다 조금 높음</li>
+      <li class="v">평가 <span class="g g-bad">나쁨</span> 세 광고 합쳐 장바구니 2 · 구매 0(이 광고만의 아마존 숫자는 못 나눔)</li>
+    </ul>
+  </div>
+</div>
+
+<h2>PDRN 립세럼 · 2개</h2>
+
+<div class="ad">
+  <img src="img/06_lipserum_milkybloom.png" alt="PDRN 립세럼 milkybloom 광고 미리보기">
+  <div class="txt">
+    <h3>milkybloom1225</h3>
+    <ul>
+      <li>11-30 만듦 · 하루 예산 $40 · 학습 중(틱톡이 아직 맞는 사람을 찾는 단계)</li>
+      <li>12-02 지출 $48.34 · 클릭률 4.0% · 클릭당 $0.16</li>
+      <li>아마존: 조회 307 · 장바구니 0 · 구매 0건 · 매출 $0</li>
+      <li class="v">클릭률은 보통(약 1%)보다 조금 높음</li>
+      <li class="v">평가 <span class="g g-bad">나쁨</span> 상품 페이지 307까지 오지만 장바구니 0 · 구매 0(학습 중)</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ad">
+  <img src="img/07_jb_lipserum.png" alt="PDRN 립세럼 Jerry and Beanstalk 광고 미리보기">
+  <div class="txt">
+    <h3>Jerry and Beanstalk</h3>
+    <ul>
+      <li>하루 예산 $50</li>
+      <li>12-02 지출 $48.82 · 클릭률 4.9% · 클릭당 $0.20</li>
+      <li>아마존: 조회 462 · 장바구니 0 · 구매 0건 · 매출 $0</li>
+      <li class="v">클릭률은 보통(약 1%)보다 조금 높음 — 하루 지출 가장 큼</li>
+      <li class="v">평가 <span class="g g-bad">나쁨</span> 하루 지출이 가장 큰데($48.82) 상품 페이지 462 · 장바구니 0</li>
+    </ul>
+  </div>
+</div>
+
+<h2>립글로스 · 클렌징워터 · 2개</h2>
+
+<div class="ad">
+  <img src="img/05_joyoo.png" alt="히알 볼륨 립글로스 joyoo 광고 미리보기">
+  <div class="txt">
+    <h3>히알 볼륨 립글로스 — joyoo.ugc (dr.petit global 계정 영상)</h3>
+    <ul>
+      <li>하루 예산 $20</li>
+      <li>12-02 지출 $19.47 · 클릭률 70.6% · 클릭당 $0.01</li>
+      <li>아마존: 조회 5,212 · 장바구니 6 · 구매 0건 · 매출 $0</li>
+      <li class="v warn">클릭률은 비정상(70.6%)이지만 클릭 대부분은 실제 방문 — 틱톡 클릭 8,554 중 61%(5,212)가 아마존 상품 페이지까지 옴 · 장바구니 6, 구매 0</li>
+      <li class="v">평가 <span class="g g-mid">보통</span> 상품 페이지 5,212까지 오고 장바구니 6, 구매는 아직 0</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ad">
+  <img src="img/04_cleansing.png" alt="마일드 클렌징워터 광고 미리보기">
+  <div class="txt">
+    <h3>마일드 클렌징워터 — 시딩 크리에이터 영상</h3>
+    <ul>
+      <li>하루 예산 $30</li>
+      <li>12-02 지출 $29.37 · 클릭률 24.1% · 클릭당 $0.01</li>
+      <li>아마존: 클릭 848 · 조회 7 · 장바구니 0 · 구매 0건 · 매출 $0(12-03 18시 다시 봄) — 광고 주소는 클렌징워터 상품 상세 페이지(amazon.com/dp/B0GTYWPZNQ)가 맞고, 상품은 판매 중·재고 있음($19.50)</li>
+      <li class="v">주소·상품 문제 아님 — 틱톡 클릭 2,451 중 상품 조회 7(0.3%): 다른 광고(61~80%)와 달리 클릭이 상품 페이지까지 거의 안 감, 구매 0</li>
+      <li class="v">평가 <span class="g g-bad">나쁨</span> 돈은 나가는데 틱톡 클릭 2,451 중 상품 페이지까지 간 게 7</li>
+    </ul>
+  </div>
+</div>
+
+<div class="foot">
+  <p>목표 = 11개 모두 '트래픽'(클릭·방문 늘리기)이라 틱톡은 클릭이 싸게 많이 나오는 쪽으로 돌림. 판매가 늘었는지는 아마존 어트리뷰션으로 봐야 함(12-03 확인, 아마존 숫자 12-02까지: 틱톡 구매 0건 · 매출 $0 · 장바구니 118 — 구매는 14일까지 늦게 잡혀 12월 중순에 다시 봄).</p>
+  <p>보통 틱톡 클릭률 약 1% 기준. 클릭이 진짜 방문인지는 아마존 상품 조회로 맞춰 봄 — 틱톡 클릭 중 상품 조회: 판테놀 milkybloom 80% · 립글로스 joyoo 61% · 클렌징 0.3%.</p>
+  <p>끄기·예산·결제 카드는 글로벌팀·대표 결정 — 이 판은 보기만 함.</p>
+</div>
+
+</div>
+</body>
+</html>
